@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.4](https://github.com/bucketeer-io/bucketeer-code-refs-action/compare/v0.0.3...v0.0.4) (2026-12-24)
+
+
+### Build System
+
+* let Go download the version code-refs asks for ([#8](https://github.com/bucketeer-io/bucketeer-code-refs-action/issues/8)) ([793fe06](https://github.com/bucketeer-io/bucketeer-code-refs-action/commit/793fe0687bdea2916e55cb8c2c4d1540ace2af8c))
+
 ## [0.0.3](https://github.com/bucketeer-io/bucketeer-code-refs-action/compare/v0.0.2...v0.0.3) (2026-11-17)
 
 
