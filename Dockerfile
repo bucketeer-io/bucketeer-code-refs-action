@@ -6,6 +6,11 @@ ARG CODE_REFS_BRANCH=main
 
 FROM golang:${GO_VERSION}-bookworm AS builder
 
+# code-refs is built from its main branch, whose go.mod can ask for a newer Go
+# than this image has. The golang images set GOTOOLCHAIN=local, which makes
+# that build fail; auto downloads the version go.mod asks for.
+ENV GOTOOLCHAIN=auto
+
 WORKDIR /build
 
 # Clone the external repository
